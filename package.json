@@ -1,0 +1,23 @@
+{
+  "name": "hazmoona_e22_cypress_automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bilalhussain-sqat/hazmoona_e22_cypress_automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bilalhussain-sqat/hazmoona_e22_cypress_automation/issues"
+  },
+  "homepage": "https://github.com/bilalhussain-sqat/hazmoona_e22_cypress_automation#readme",
+  "devDependencies": {
+    "cypress-real-events": "^1.15.0"
+  }
+}
